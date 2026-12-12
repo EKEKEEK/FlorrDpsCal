@@ -1,6 +1,7 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="referrer" content="no-referrer">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FlorrDpsCal | florr.io DPS Calculator</title>
@@ -8,11 +9,8 @@
 <meta property="og:title" content="FlorrDpsCal | florr.io DPS Calculator">
 <meta property="og:description" content="Build a loadout, set talents, pick any mob and see your DPS, kill time and drops.">
 <meta property="og:type" content="website">
-<meta name="google-site-verification" content="hy8k5gL1WMHkMD4Y11z83A5P2Ksg9eyo1qvapszKGNE" />
-<link rel="canonical" href="https://ekekeek.github.io/FlorrDpsCal/">
-<meta property="og:url" content="https://ekekeek.github.io/FlorrDpsCal/">
 <meta property="og:site_name" content="FlorrDpsCal">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"FlorrDpsCal","alternateName":["florr.io DPS calculator","florr DPS calculator","florr 伤害计算器","calculadora de DPS de florr.io","калькулятор DPS florr.io"],"url":"https://ekekeek.github.io/FlorrDpsCal/","applicationCategory":"GameApplication","operatingSystem":"Any","inLanguage":["en","zh","es","ru"],"description":"Free florr.io DPS calculator: build a loadout, set talents, pick any mob and see damage per second, kill time, drops and the best petals.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"FlorrDpsCal","alternateName":["florr.io DPS calculator","florr DPS calculator","florr 伤害计算器","calculadora de DPS de florr.io","калькулятор DPS florr.io"],"applicationCategory":"GameApplication","operatingSystem":"Any","inLanguage":["en","zh","es","ru"],"description":"Free florr.io DPS calculator: build a loadout, set talents, pick any mob and see damage per second, kill time, drops and the best petals.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <meta name="theme-color" content="#7df28d">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2218%22%20fill%3D%22%237df28d%22/%3E%3Cg%20transform%3D%22translate%2832%2032%29%22%20fill%3D%22%23121212%22%3E%3Ccircle%20cy%3D%22-13%22%20r%3D%228%22/%3E%3Ccircle%20cx%3D%2212.4%22%20cy%3D%22-4%22%20r%3D%228%22/%3E%3Ccircle%20cx%3D%227.6%22%20cy%3D%2210.5%22%20r%3D%228%22/%3E%3Ccircle%20cx%3D%22-7.6%22%20cy%3D%2210.5%22%20r%3D%228%22/%3E%3Ccircle%20cx%3D%22-12.4%22%20cy%3D%22-4%22%20r%3D%228%22/%3E%3Ccircle%20r%3D%228.5%22%20fill%3D%22%237df28d%22/%3E%3Ccircle%20r%3D%225.2%22/%3E%3C/g%3E%3C/svg%3E">
 <meta name="claude:search" content="A damage-per-second calculator for the browser game florr.io, laid out as a light analytics dashboard: total DPS, kill time and talent-point cards, a per-petal damage chart, target card, ten loadout slot cards, a talents panel and green insight cards that suggest the best swap. Petals, mobs and talents open in slide-in sheets; on phones they sit behind a bottom bar. Also a petal encyclopedia and a DPS table against every mob.">
@@ -465,6 +463,48 @@ details summary{cursor:pointer;color:var(--mute);font-size:13px;margin-top:8px}
 .foot{color:var(--mute);font-size:12px;padding:0 0 28px;text-align:center}
 .foot.trust{margin-top:-20px}.foot a{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+:root{--ink:#142f2b;--bg:#edf4ef;--soft:#f1f6f3;--line:#dfeae4;--mute:#5e746c;--gd:#117553;--g:#94f4aa;--r:18px}
+body{background:var(--bg)}
+.top{padding-block:18px}.wm{font-weight:500}.wm b{color:#13845c;font-weight:700}
+.nav a[aria-current=page]{background:#d3efda;color:#105637;font-weight:600}
+.find,.lang select{background:white;border-color:#d6e4dc}
+.hero{position:relative;isolation:isolate;background:radial-gradient(ellipse at 52% 140%,#23845c,transparent 65%),linear-gradient(110deg,#0d332f,#125043);border-radius:26px;align-items:center;grid-template-columns:minmax(0,1fr) 240px minmax(270px,.86fr);padding:22px 28px;margin-bottom:18px;gap:20px}
+.hero:before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;background:radial-gradient(#bcffcf30 1px,transparent 1.3px) 0 0/17px 17px;mask-image:linear-gradient(90deg,transparent,#000,transparent)}
+.hl{min-width:0}.hrow,.accn,.hnum small{color:#c4e6db}.hnum{font-size:clamp(64px,6.6vw,94px);color:white;font-weight:600;line-height:1;white-space:normal}.hnum small{display:block;margin:6px 0 0;font-size:14px}.hnum sup{color:#a2f5b2}
+.accb:not(.on){color:#eaffed;border:1px solid #ffffff40;background:#ffffff12}.accb b{color:#152f25;background:#b9f8bc}
+.hero .pillb{min-height:40px;border:0;padding-block:4px}
+#orbit{width:232px;height:232px;position:relative;justify-self:center;display:grid;place-items:center}
+#orbit:before{content:"";position:absolute;inset:10%;border:1.5px dashed #a7f9bf80;border-radius:50%;box-shadow:0 0 0 22px #d8ffda06,inset 0 0 0 26px #d8ffda06}
+#orbit button{position:absolute;transform:translate(-50%,-50%);border:0;background:none;padding:0;width:42px;height:42px;display:grid;place-items:center;border-radius:10px;color:white;transition:scale .16s;transform-origin:0 0}
+#orbit button:hover{scale:1.15;z-index:2}#orbit .vacant{background:#23594b;border:1px dashed #81c7a6;font-size:20px}
+#orbit .try{background:#c4ff98;color:#133826;left:50%;top:65%;height:auto;min-height:27px;line-height:1.1;width:max-content;max-width:106px;font-size:12px;font-weight:600;padding:5px 10px;border-radius:15px}
+#orbit .face{width:72px;filter:drop-shadow(0 5px 0 #06291e4d);translate:0 -6px}
+#orbit .face.sample{translate:0 -17px;width:60px}
+#orbit svg.ico{filter:drop-shadow(0 3px 1px #082c2044)}
+.hero .ins{align-self:center;height:auto;perspective:none}
+.hero .ic:not([data-k="0"]){display:none}
+.hero .ic[data-k="0"]{position:relative;height:auto;min-height:172px;width:100%;display:block;padding:19px 20px 38px;border-radius:18px;background:#ffffff10;color:#f8fffa;border:1px solid #ffffff26}
+.hero .ic:after{display:none}.hero .ic .ih{display:flex;color:#b4ffbd}.hero .ic .ih span,.hero .ic .ih .ar,.hero .ic .dots{display:flex}
+.hero .ic p{margin:13px 0 0;font-size:16px;font-weight:400;line-height:1.45}
+.hero .ic .dots{bottom:16px}.ic .dots i{background:#ffffff50}.ic .dots i.on{background:#b4ffbd}
+.c,.slw,.wcard,.pt{border:1px solid #dce8e0;box-shadow:0 3px 8px #0a382906}
+.slw{background:white;padding:14px 16px 16px;border-radius:var(--r);align-content:start}
+.slh{font-weight:600;color:var(--ink);font-size:16px;flex-wrap:wrap}
+.slots{gap:8px}.sc{min-width:0;padding:9px;gap:6px;border-radius:13px;background:#f4f8f5;grid-template-columns:auto minmax(0,1fr) auto}
+.sc.empty{border:1px dashed #bdd2c4;background:#f7faf8}.sc.empty .sv{color:#377e5f;background:#e2f3e8;box-shadow:none}
+.sc[aria-pressed=true],.sc:hover,.pt:hover,.wcard:hover{border-color:#239567;background:#ebfff1}
+.sc>span:not(.sv){min-width:0;max-width:100%;overflow:hidden}
+.sc b{font-weight:600}.sc .ar{padding:1px}.sc .ar svg{width:14px}
+.pt .sv,.pt .sv svg{width:62px;height:62px}.pt b{white-space:normal;overflow-wrap:anywhere;line-height:1.12;font-size:13px}.pt{background:white}.pt:hover .sv{transform:rotate(-4deg) scale(1.06)}
+.pt .sv{transition:transform .2s}.wcard{background:white}.wcard>div{min-width:0}
+button:focus-visible,a:focus-visible,[role=button]:focus-visible{outline:3px solid #36bfa4;outline-offset:3px}
+@media(min-width:1181px){.dash{grid-template-areas:"sl sl sl sl sl sl side" "k1 k1 k2 k2 k3 k3 side" "w1 w1 w1 w2 w2 w2 side"}}
+@media(min-width:761px) and (max-width:1180px){.dash{grid-template-areas:"sl sl sl sl sl sl" "k1 k1 k2 k2 k3 k3" "w1 w1 w1 w2 w2 w2"}.hero{grid-template-columns:1fr 240px}.hero .ins{grid-column:1/-1}.hero .ic[data-k="0"]{min-height:0;padding:13px 18px 24px}.hero .ic p{margin-top:5px}.logo{margin-right:0}.top{gap:7px}.nav a{padding-inline:10px}.find{max-width:170px;overflow:hidden}}
+@media(max-width:940px){.wm{display:none}}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr) 216px;padding:16px;gap:12px;border-radius:20px}.hero .ins{grid-column:1/-1}.hero .ic[data-k="0"]{min-height:0;padding:11px 14px 22px}.hero .ic p{font-size:14px;margin-top:5px}.hero .ic .dots{bottom:10px}.slw{padding:10px}.slots{gap:5px}.sc{grid-template-columns:1fr;padding:6px 1px;gap:2px}.sc .sv,.sc .sv svg{width:min(10vw,46px);height:min(10vw,46px)}.sc.empty>span:last-child{display:none}.dash{grid-template-areas:"sl sl" "k2 k3" "w1 w1" "k1 k1"}.slh{font-size:14px}.top{gap:4px;padding-block:10px}.nav a{padding-inline:7px}.lang select{max-width:72px}.logo svg{width:37px}.hnum{font-size:clamp(42px,11vw,65px)}}
+@media(max-width:540px){.hero{display:flex;flex-direction:column;gap:8px}.hl{width:100%;text-align:center}.hrow,.acc{justify-content:center}.acc{margin-top:8px}.hnum{margin-top:8px;font-size:54px}.hero .ins{width:100%}#orbit{zoom:.92}.nav{gap:0}.lang select{padding-inline:2px}.top{flex-wrap:wrap}}
+
 </style>
 </head>
 <body>
@@ -486,7 +526,7 @@ details summary{cursor:pointer;color:var(--mute);font-size:13px;margin-top:8px}
       <div class="hnum" aria-live="polite"><span id="bigDps"></span><small id="exDps"></small></div>
       <div class="acc" id="acc"></div>
     </div>
-    <div class="ins" id="ins" aria-live="polite"></div>
+    <div id="orbit"></div><div class="ins" id="ins" aria-live="polite"></div>
   </div>
   <div class="dash">
     <article class="c k1" id="k1"></article>
@@ -539,7 +579,7 @@ details summary{cursor:pointer;color:var(--mute);font-size:13px;margin-top:8px}
 </section>
 </main>
 <p class="foot wrap" data-i="Unofficial fan-made tool. Not affiliated with florr.io or M28. Stats from the Fandom and wiki.gg wikis.">Unofficial fan-made tool. Not affiliated with florr.io or M28. Stats from the Fandom and wiki.gg wikis.</p>
-<p class="foot wrap trust"><span data-i="No tracking, no ads, no accounts. Everything runs in your browser and nothing is sent anywhere.">No tracking, no ads, no accounts. Everything runs in your browser and nothing is sent anywhere.</span> <a href="https://github.com/EKEKEEK/FlorrDpsCal" target="_blank" rel="noopener" data-i="Source code on GitHub">Source code on GitHub</a> · <a href="https://chromewebstore.google.com/detail/ajajmegbbgacmclhhmolhbkbodhficml" target="_blank" rel="noopener" data-i="In-game overlay for Chrome">In-game overlay for Chrome</a></p>
+<p class="foot wrap trust"><span id="artnote"></span> <a href="https://official-florrio.fandom.com/wiki/Petals" rel="noreferrer">Florr.io Community Wiki</a> · <a href="https://official-florrio.fandom.com/wiki/Mobs">Mob images</a> · <a href="https://github.com/EKEKEEK/FlorrDpsCal" target="_blank" rel="noopener" >Original calculator by EKEKEEK</a> · <a href="https://chromewebstore.google.com/detail/ajajmegbbgacmclhhmolhbkbodhficml" target="_blank" rel="noopener" data-i="In-game overlay for Chrome">In-game overlay for Chrome</a></p>
 
 <nav class="qbar" aria-label="Quick actions">
   <button data-open="shM"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="4" fill="currentColor"/></svg><span data-i="Target">Target</span></button>
@@ -1236,8 +1276,37 @@ const artM=m=>A["m:"+m.n]||A[m.n]||(ARTC["m:"+m.n]??=glyph(MI_MAP,m.n,"beetle"))
 const tile_=c=>`<rect x="-46" y="-46" width="92" height="92" rx="14" fill="${c}"/><rect x="-46" y="-46" width="92" height="92" rx="14" fill="none" stroke="${dkk(c,.72)}" stroke-width="7"/><rect x="-38" y="-40" width="76" height="22" rx="10" fill="#fff" opacity=".13"/>`;
 const pInner=(p,c)=>c?tile_(c)+`<g transform="scale(.72)">${artP(p)}</g>`:artP(p);
 const mInner=(m,c)=>(c?`<circle r="46" fill="${c}" fill-opacity=".16" stroke="${c}" stroke-width="5"/>`:"")+`<g transform="scale(${c?.8:1})">${artM(m)}</g>`;
-const pIcon=(p,sz=28,c)=>`<svg class="ico" width="${sz}" height="${sz}" viewBox="-50 -50 100 100" aria-hidden="true">${pInner(p,c)}</svg>`;
-const mIcon=(m,sz=28,c)=>`<svg class="ico" width="${sz}" height="${sz}" viewBox="-50 -50 100 100" aria-hidden="true">${mInner(m,c)}</svg>`;
+
+// MediaWiki filenames use the first two MD5 digits for the image directory.
+const imageDirs={"Basic":"6dbf00fb83b788602b42","Light":"6cee7c8f6160a196943b","Rock":"2b0706945aaca41e93aa","Stinger":"b242d09f0ed96cbb8d51","Iris":"a68fc77d00139bc7756a","Wing":"3709fa507a03357d5487","Leaf":"b5ea47cec0803a547719","Dead Leaf":"1850b7791fc724e3bca6","Coin":"091783f6634fac7bb494","Light Bulb":"7aa1d9a44e099713d924","Lightning":"d40f1a70e9588a4a8c4d","Magic Stinger":"7a2f2a8d6f7a725c14c8","Magic Missile":"bf0ee9f26db53b24bd6c","Broccoli":"e974dbbbb15baaf96096","Peas":"b45b1f4164da3071c7dc","Bone":"f4602c11ad3b07565a5f","Orange":"e8d144c7c24275b7929e","Clay":"85c6e5e30d72f9b68060","Card":"e8563f4c4f25a288519a","Soil":"1472f829f3d0d1334b84","Faster":"0fd4f00bda0f4e416467","Root":"57a3b165b42c8249a086","Clover":"abfc1b047bba72c83427","Yin Yang":"9efef6463c1609759aae","Glass":"577c672c5e3ae002fa7b","Mjölnir":"e70fa7a666c6be3e12d0","Lentil":"32bcb6292b5f3030a3cc","Square":"d1fc4720b81e8267ca21","Rose":"1ef79f614c2c5033c143","Missile":"eb9bdd26885c46a5aa01","Grapes":"030c79a630e02eb342c1","Cactus":"5d6802630f480625e69a","Bubble":"106081e9452baa6ad118","Pollen":"1c78a6e36330f2d7df8a","Dandelion":"f679551d1d3b83ac3d7d","Beetle Egg":"cf04aa32b6ad005a1b4f","Antennae":"97d6d8772ef12ca14f3d","Heavy":"95a3d946e3eadc828555","Web":"3a832c0887706ee82de9","Honey":"6a4453514150f59047b8","Salt":"ce278ea4aca4a2e61feb","Rice":"ce8471bb36b9a3e36fcd","Corn":"898371ad0abd17ce3fcc","Sand":"31252e330975c54055c3","Pincer":"465cbdd1f5f35ab25b30","Yucca":"3d8009cd95d84bb3fc5c","Magnet":"a5e787d8e79b761593ac","Yggdrasil":"0e0738819aa11953bf5e","Starfish":"5e83f705c080fd4d6c46","Pearl":"e9d45ddc5a1cc78051c1","Jelly":"cf2579137350c1ca1571","Claw":"75aaa8b4aa2068ff216f","Shell":"5cd78b3ab3a0859726ec","Cutter":"35820bf1b8d3da690cec","Dahlia":"37eecbabaeab18e47ffa","Uranium":"80745a091a6f2f99d357","Sponge":"6e11b0dd689ab5c37f6c","Fang":"bde474770cf79c4f6e40","Third Eye":"09d625cf59a51ee5376d","Mysterious Stick":"aac8ee44e40fbbd39159","Mysterious Powder":"5b0e876a67c91cef1cd0","Air":"ee8abe53dfb1b6acc6f1","Basil":"06f55adbe5a40a608fd7","Ant Egg":"c755f187e248dd14e268","Poo":"644412e8fbfaeae9df95","Cotton":"2cdae7b17f019d3bdfd6","Carrot":"3e2b25c7a85e2df25011","Plank":"b6ac383e2c0fe51bb6d1","Tomato":"722b3d56b526cb1a22e8","Dark Mark":"1ff4e22375ad67bd4301","Rubber":"9211190c46e72c0257b3","Blood Stinger":"b7fb08b60c753a3a4eaf","Bur":"85a6c7ed2a9577735665","Ankh":"d691e03938314c5ee668","Dice":"457ae1ea88324d0c430c","Talisman of Evasion":"5356329fccfb4ff599b8","Battery":"bdecbc7ef758dbdb640b","Amulet":"7521bb5dff0a10d78778","Compass":"e7f0a29998728678eee5","Disc":"e964c7a332aa4295cbe4","Shovel":"fe006767a36da137b67f","Poker Chip":"9a8ebe473d3520b6fdcf","Moon Rock":"a1f270c6897464640c3a","Privet Berry":"3746acd91125b4036c61","Corruption":"daeeca29909d136b228c","Mana Orb":"31153afa0aea2e524147","Blueberries":"c4d23d51619e189eec39","Magic Cotton":"200ba3fa94b865d00087","Magic Leaf":"073b4b5db36730cf80c5","Magic Cactus":"6220ee905c0bb8801e56","Magic Eye":"90db65c1d167d4652cd5","Magic Stick":"b4ee15f2925a54549494","Magic Bubble":"b0d667243f9b7e469523","Coral":"d13af7bfae4b629c8f3d","Nazar Amulet":"960ba0cb3ff214840359","Mimic":"1f1a3ce02f864de6a177","Fragment":"9625c29adb595f51a6b4","Mecha Missile":"07e592a37df9b4dccd8d","Wax":"69401f58e0c3a70d3b07","Golden Leaf":"a605ef9678604e2e2bd1","Cogwheel":"836949841b4030bca38e","Monstera":"187f076e63f695d5f80f","Mecha Antennae":"b67a3ff240be431ee316","Laser":"a9466238c5d55cfd5056","Domino":"8f8773caceff77eccf86","Bean":"8a9c0f7b76893464640b","Sawblade":"86d0e9d385d7e3eb7e31","Triangle":"8dcd1c1afb1a8f966bf2","Dust":"9c99d8f6b2d95a02989e","Electric Web":"78a6215bc0b944dbae1d","Blood Sacrifice":"f1ed22998ec76ab6f9b2","Totem":"e1a1ecd4568d2c6dea3c","Mysterious Relic":"e2f9fdaa5064eb5c8338","Paranormal Goggles":"fd1acad9a16d3e7bd3d8","Champion's Crown":"dcee60d0f311e081f753","Bandage":"7a92fb8cd55ecea16905","Lotus":"180e7790eb6af38db7a8","Pharaoh's Crown":"ba87456b2925e71a9ef6","Soul Splitter":"56ee2263378d08a3fdad","Fossil":"64183b99be615c4b735f"};
+function petalURL(p,i){
+ const stem=p.n.replace('Mjölnir','Mjolnir').replaceAll(' ','_'), dir=imageDirs[p.n]?.slice(i*2,i*2+2);
+ if(!dir||!RAR[i])return '';
+ return 'https://static.wikia.nocookie.net/official-florrio/images/'+dir[0]+'/'+dir+'/'+encodeURIComponent(stem).replaceAll("'","%27")+'_%28'+RAR[i][0]+'%29.png/revision/latest/scale-to-width-down/128';
+}
+const pIcon=(p,sz=28,c)=>{
+ const i=c?RAR.findIndex(r=>r[1]===c):p.r||0,url=petalURL(p,i);
+ return `<svg class="ico" width="${sz}" height="${sz}" viewBox="-50 -50 100 100" aria-hidden="true"><g>${pInner(p,c)}<circle cx="36" cy="36" r="9" fill="#ffbd49" stroke="#75421a" stroke-width="3"/></g>${url?'<image x="-50" y="-50" width="100" height="100" visibility="hidden" href="'+url+'" onload="this.previousElementSibling.style.display=\'none\';this.setAttribute(\'visibility\',\'visible\')" onerror="this.remove()"/>':''}</svg>`;
+};
+
+const example=[['Rice',6],['Coral',5],['Lentil',5],['Pincer',6],['Light',4],['Rose',5],['Lightning',6],['Bur',4],['Battery',5],['Leaf',4]];
+function drawOrbit(n){
+ const preview=!S.slots.slice(0,n).some(Boolean), item=preview?example:S.slots;
+ const label=({zh:"试用示例",es:"Probar ejemplo",ru:"Пример"})[LANG]||"Try sample";
+ $('orbit').innerHTML=`<svg class="face ${preview?'sample':''}" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36" fill="#ffda52" stroke="#ce9224" stroke-width="5"/><path d="M13 41A29 29 0 0 1 42 12" fill="none" stroke="#ffec8a" stroke-width="5" stroke-linecap="round"/><g fill="#352c21"><ellipse cx="28" cy="35" rx="4" ry="8"/><ellipse cx="52" cy="35" rx="4" ry="8"/></g><path d="M28 50Q40 62 52 50" fill="none" stroke="#352c21" stroke-width="4" stroke-linecap="round"/></svg>`+
+ Array.from({length:n},(_,k)=>{
+ const a=2*Math.PI*k/n,x=item[k],p=x&&pet(x[0]),title=t("Slot {0}",k+1)+' · '+(p?rn(x[1])+' '+pn(p):t('Add a petal'));
+ return `<button class="${p?'':'vacant'}" style="left:${50+40*Math.sin(a)}%;top:${50-40*Math.cos(a)}%" data-ring="${k}" title="${esc(title)}" aria-label="${esc(title)}">${p?pIcon(p,42,RAR[x[1]][1]):'+'}</button>`
+ }).join('')+(preview?`<button class="try" data-sample>${label}</button>`:'');
+ $('artnote').textContent=({zh:'图标按稀有度从社区维基加载。橙点表示备用插图。',es:'Iconos por rareza de la wiki. Un punto naranja indica una ilustración alternativa.',ru:'Значки из вики по редкости. Оранжевая точка означает запасную иллюстрацию.'})[LANG]||'Icons load by rarity from the community wiki. An amber dot marks a fallback drawing.';
+}
+const mobDirs={"Baby Ant":["Baby_Ant","83e651431a39f8065b6e"],"Worker Ant":["Worker_Ant","f1ea0f18f00eb81b88d6"],"Soldier Ant":["Soldier_Ant","eb65ff48b0cb1b0b9719"],"Queen Ant":["Queen_Ant","3db32a30fd9ea375c198"],"Ant Egg":["Ant_Egg_(Mob)","fe6ded23ab843084834a"],"Ant Hole":["Ant_Hole","132eb1f7327254da5030"],"Baby Fire Ant":["Baby_Fire_Ant","265598a5b930491dfee5"],"Worker Fire Ant":["Worker_Fire_Ant","ae2df3f8827eee0316ae"],"Soldier Fire Ant":["Soldier_Fire_Ant","1f0fd8a6e579005d9cb8"],"Queen Fire Ant":["Queen_Fire_Ant","b72a1f834af0483ec644"],"Fire Ant Egg":["Fire_Ant_Egg","4d504f0b5ec3b791ef9d"],"Baby Termite":["Baby_Termite","c9095059b21367777a4c"],"Worker Termite":["Worker_Termite","cf69b0c83e4cae12f465"],"Soldier Termite":["Soldier_Termite","b840ab4522b18b6395df"],"Termite Overmind":["Termite_Overmind","200a8322ca75b34ca3ec"],"Soldier Diver Ant":["Diver_Soldier_Ant","f3b3ffdd04e4c66bf41c"],"Ladybug":["Ladybug","688f3b61fbf19192539e"],"Jungle Ladybug":["Ladybug_(Jungle)","de881ee01fc1246cd1a5"],"Desert Ladybug":["Ladybug_(Desert)","06e91f5f9e6e853c15e6"],"Shiny Ladybug":["Ladybug_(Shiny)","4c7f198016f74d057150"],"Bee":["Bee","868f19410998e21f6f92"],"Bumble Bee":["Bumble_Bee","3f348e008206de44464b"],"Hornet":["Hornet","d83b05c15a2b7be1674c"],"Wasp":["Wasp","4a407d95bd0327844fba"],"Hel Wasp":["Hel_Wasp","1c9a5c89763848f40ae9"],"Mecha Wasp":["Mecha_Wasp","e42c75a0251f4e97392b"],"Beetle":["Beetle","7fd74f4b3816c117849a"],"Hel Beetle":["Hel_Beetle","a337669113c840226946"],"Mummy Beetle":["Mummy_Beetle","ec3727248450d5b1c4a9"],"Nazar Beetle":["Nazar_Beetle","52070ecb9900fae71452"],"Pharaoh Beetle":["Pharaoh_Beetle","ab6a668b27d120155cb9"],"Rock":["Rock_(Mob)","2b54e2e44d13728560b5"],"Cactus":["Cactus_(Mob)","b6691f808c6b61c6db20"],"Bush":["Bush","8e63cdcff04d78845f31"],"Centipede (segment)":["Centipede_(Head)","dade1468a9a03fd3aad3"],"Desert Centipede (segment)":["Desert_Centipede","d8eb8a5b345ee99f3e74"],"Jungle Centipede (segment)":["Evil_Centipede","264a0f9f446c1defda93"],"Hel Centipede (segment)":["Hel_Centipede","5a4d32a52232340bf03e"],"Spider":["Spider","10107f8c6feafdaccecf"],"Mecha Spider":["Mecha_Spider","4b6f6a8ca2225707d52d"],"Scorpion":["Scorpion","dd09ec812b259bccd555"],"Crab":["Crab","3270ab8ca849382a80db"],"Mecha Crab":["Mecha_Crab","20c7f155f326336e2f30"],"Starfish":["Starfish_(Mob)","b92ac5e30e5a2a2ba4d8"],"Sponge":["Sponge_(Mob)","5c0148862a76d75f190a"],"Shell":["Shell_(Mob)","72f08acf90dcd55da6c2"],"Jellyfish":["Jellyfish","d97ea6c9bf4f13bca144"],"Leech":["Leech","c5bcd0731840bf6be67e"],"Bubble":["Bubble_(Mob)","b2b8c07ea9b6b0f8f3b8"],"Leafbug":["Leafbug","25cc5334f8e63df2b4e4"],"Golden Leafbug":["Golden_Leafbug","54f60e1899d08e2dffc8"],"Mecha Flower":["Mecha_Flower","2cc3975ce0056772e8d8"],"Moth":["Moth","e875c6315f1d6cfccca3"],"Roach":["Roach","f1a6dff3d0961e3534cf"],"Firefly":["Firefly","3ee5888dd903e86e1c07"],"Mantis":["Mantis","7f1f3e2d5c8c27d6d1e3"],"Dandelion":["Dandelion_(Mob)","82991323b2933a55d283"],"Sandstorm":["Sandstorm","1410a5734478fabbfe9f"],"Garbage":["Garbage","88355859700367abbb14"],"Fly":["Fly","b17e529d7d7bc72c2738"],"Barrel":["Barrel","e23c3f6853c0251b0fa5"],"Hel Spider":["Hel_Spider","2035e5dfb5ef79fa2c22"],"Square":["Square_(Mob)","f8fe654ebc6f3aaf012a"],"Magic Firefly":["Magic_Firefly","17ca50aba429c6fe646f"],"Termite Egg":["Termite_Egg","2e2162924554fc6b342d"],"Tomb":["Tomb","b3b7f4cf4a8329b24666"],"Ghost":["Ghost","d7e08f851a518fd32ee5"],"Silverfish":["Silverfish","1cb8f4608ef47711dd70"],"Worm":["Worm","63c21c22806564a3e27b"],"Gambler":["Gambler","2fbbf50b46848b579443"],"Digger":["Digger","783008fdd65870a0ab05"],"Assembler":["Assembler","5f1015ca276529ab263b"],"Target Dummy":["Target_Dummy","a85d7608ecc02bc43122"]};
+function mIcon(m,sz=28,c,offline=false){
+ const i=c?RAR.findIndex(x=>x[1]===c):m.r||0, info=mobDirs[m.n],d=info?.[1].slice(i*2,i*2+2);
+ const name=info&&RAR[i]?encodeURIComponent(info[0]+'_('+RAR[i][0]+').png').replaceAll('(','%28').replaceAll(')','%29'):'';
+ const url=d&&name&&!offline?'https://static.wikia.nocookie.net/official-florrio/images/'+d[0]+'/'+d+'/'+name+'/revision/latest/scale-to-width-down/160':'';
+ return `<svg class="ico" width="${sz}" height="${sz}" viewBox="-50 -50 100 100" aria-hidden="true"><g>${mInner(m,c)}${url?'<circle cx="36" cy="36" r="9" fill="#ffbd49" stroke="#75421a" stroke-width="3"/>':''}</g>${url?`<image x="-50" y="-50" width="100" height="100" visibility="hidden" href="${url}" onload="this.previousElementSibling.style.display='none';this.setAttribute('visibility','visible')" onerror="this.remove()"/>`:''}</svg>`;
+}
 
 
 // ---------- Talents (florrio.wiki.gg/wiki/Talents + Fandom talent pages, Dec 2026) ----------
@@ -1390,7 +1459,7 @@ const MOBN=n=>MOBS.find(x=>x.n===n);
 const ftime=x=>{if(!isFinite(x)||x<0)return t("never");if(x<1)return x.toFixed(2)+"s";if(x<60)return x.toFixed(1)+"s";if(x<3600)return Math.floor(x/60)+"m "+Math.round(x%60)+"s";if(x<86400)return(x/3600).toFixed(1)+"h";if(x<864e4)return(x/86400).toFixed(1)+t(" days");return t("years")};
 function shade(h){const n=parseInt(h.slice(1),16),f=x=>Math.round(x*.72);return`rgb(${f(n>>16)},${f(n>>8&255)},${f(n&255)})`}
 const tile=(p,i,extra="",dup=0)=>{const c=RAR[i][1];
-  return`<div class="tile" style="background:${c};border-color:${shade(c)}" ${extra}>${pIcon(p,40)}<span class="o">${esc(pn(p))}</span>${dup?`<b class="dup o">+${dup}</b>`:""}<b class="x o">${rn(i).slice(0,3)}</b></div>`};
+  return`<div class="tile" style="background:${c};border-color:${shade(c)}" ${extra}>${pIcon(p,40,c)}<span class="o">${esc(pn(p))}</span>${dup?`<b class="dup o">+${dup}</b>`:""}<b class="x o">${rn(i).slice(0,3)}</b></div>`};
 const dot=i=>`<i class="dot" style="background:${RAR[i][1]}"></i>`;
 const sortHead=(tb,k,d)=>document.querySelectorAll(`#${tb} th[data-k]`).forEach(th=>{if(th.dataset.k===k)th.setAttribute("aria-sort",d>0?"ascending":"descending");else th.removeAttribute("aria-sort")});
 const ndText=p=>t(p.nd?"No damage (by design)":p.glr?"Boosts the reload of your other petals":"No damage numbers published");
@@ -1655,7 +1724,7 @@ function cardSVG(){const E=env(),C=curTarget(E),L=loadout(C.T),n=nSlots(),i=C.i?
    <rect x="60" y="62" width="62" height="36" rx="18" fill="#7df28d"/><g transform="translate(91 80) scale(.72)" fill="#121212"><circle cy="-8.5" r="5"/><circle cx="8" cy="-2.6" r="5"/><circle cx="5" cy="7" r="5"/><circle cx="-5" cy="7" r="5"/><circle cx="-8" cy="-2.6" r="5"/><circle r="5.5" fill="#7df28d"/><circle r="3.4"/></g>
    <text x="136" y="89" font-size="26" fill="#121212" font-weight="300">Florr<tspan font-weight="600">Dps</tspan>Cal</text>
    <text x="60" y="176" font-size="24" fill="#555">${esc(t("Your DPS against"))}</text>
-   <g transform="translate(60 196)">${mIcon(C.m,44,RAR[i][1])}</g><text x="116" y="227" font-size="26" fill="#121212" font-weight="500">${esc(mn(C.m.n))} <tspan fill="#8d8d8d" font-weight="400">${esc(rn(i))}</tspan></text>
+   <g transform="translate(60 196)">${mIcon(C.m,44,RAR[i][1],true)}</g><text x="116" y="227" font-size="26" fill="#121212" font-weight="500">${esc(mn(C.m.n))} <tspan fill="#8d8d8d" font-weight="400">${esc(rn(i))}</tspan></text>
    <text x="52" y="390" font-size="176" fill="#121212" font-weight="300" letter-spacing="-7">${big[1]}<tspan font-size="58" dy="-104" letter-spacing="0">${big[2]}</tspan></text>
    <text x="60" y="428" font-size="22" fill="#8d8d8d">(${fi(L.dps)}) · ${esc(t("Kill time"))} ${kill}</text>
    <line x1="60" y1="462" x2="1140" y2="462" stroke="#efefef" stroke-width="2"/><text x="60" y="490" font-size="18" fill="#8d8d8d">${esc(t("Talents"))} · ${tpSpent()}/${tpAt(lv)} TP · ${esc(t("Level"))} ${lv}</text>${talG}
@@ -1791,7 +1860,7 @@ function drawW2(L,C,B){const m=C.m,i=C.i,st=C.st,k=m.dummy?Infinity:L.dps>0?st.H
    <div class="tst"><div><b>${fmt(st.H)}</b><span>${t("Health")}</span></div><div>${B?`<b><s>${fmt(B.A0)}</s> ${fmt(B.A1)}</b><span>${t("Armor")} (${esc(pn(pet("Bur")))})</span>`:`<b>${fmt(st.A)}</b><span>${t("Armor")}</span>`}</div><div><b>${fmt(st.B)}</b><span>${t("Body dmg")}</span></div></div>
    <div class="hp" title="${t("Kill time")} ${isFinite(k)?ftime(k):"∞"}"><i class="${dur?"drain":""}" style="${dur?`animation-duration:${dur.toFixed(2)}s`:""}"></i></div>`;
   $("tgtBtn").innerHTML=`${mIcon(m,34,RAR[i][1])}<span>${esc(mn(m.n))} <span class="cv">${rn(i)}</span></span>${IC.chev}`}
-function drawSlots(L,B){const n=nSlots();if(SEL>=n)SEL=0;
+function drawSlots(L,B){const n=nSlots();drawOrbit(n);if(SEL>=n)SEL=0;
   $("slots").innerHTML=Array.from({length:n},(_,k)=>{const x=L.per[k];
     if(!x)return`<div class="sc empty rpl${k===NEXT?" next":""}" role="button" tabindex="0" data-slot="${k}" aria-pressed="${k===SEL}"><span class="sv">+</span><span><b>${t("Slot {0}",k+1)}</b><span>${t("Add a petal")}</span></span></div>`;
     return`<div class="sc rpl${k===POP?" pop":""}" role="button" tabindex="0" data-slot="${k}" aria-pressed="${k===SEL}" data-tip="p|${esc(x.p.n)}|${x.i}">${sv(x.p,x.i,30)}<span><b>${esc(pn(x.p))}</b><span>${x.r.nodata&&!SUP[k]?rn(x.i):x.r.nodata?"":fmt(x.r.dps)}${(()=>{const mx=TT&&!x.r.nodata?tmul(pMainT(x.p),TT.bt):1;return mx!==1?` <em class="tym ${mx>1?"up":"dn"}" title="${t("Type bonus against this target")}">×${mx}</em>`:""})()}${SUP[k]?` <em class="boost" title="${t("DPS this petal adds to your other petals")}">+${fmt(SUP[k])}</em>`:""}</span></span><button class="ar" data-det="${esc(x.p.n)}" aria-label="${t("Details")}">${IC.arrow}</button><button class="rmx" data-rm="${k}" aria-label="${t("Remove")} ${esc(pn(x.p))}" title="${t("Remove")}">×</button></div>`}).join("");POP=-1;NEXT=-1}
@@ -2104,9 +2173,15 @@ function whereBlock(p,j){const L=DSRC[p.n];
   return`<h4>${t("Where to find it")}</h4>${tb}${u}${s2}`}
 
 if(location.search.includes("debug"))window.__E={calc,loadout,env,curTarget,pet,ALL,S,mobStat,MOBS,BASE,nSlots,all,TK,setLang,openSheet,pIcon,mIcon,bestTalents,tpAt,stat,readCode,applyBuild};
+$('orbit').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.hasAttribute('data-sample')){snap();for(let k=0;k<nSlots();k++)S.slots[k]=example[k].slice();SEL=0;all();return}
+ SEL=+b.dataset.ring;all();openSheet('shP');
+});
 loadShared();applyStatic();fillSelects();syncCtl();route();
 }
 
 </script>
 </body>
 </html>
+
