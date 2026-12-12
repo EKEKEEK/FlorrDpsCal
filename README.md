@@ -4,6 +4,8 @@ A free DPS calculator for [florr.io](https://florr.io). Pick a mob and rarity, b
 
 **Live site:** https://ekekeek.github.io/FlorrDpsCal/
 
+**In-game overlay:** [FlorrDpsCal Live](https://chromewebstore.google.com/detail/ajajmegbbgacmclhhmolhbkbodhficml) on the Chrome Web Store shows your live DPS, damage share and loot status under the mob you're fighting, plus this calculator's DPS for the petals you have equipped. [Source](https://github.com/EKEKEEK/florr-live-overlay).
+
 ## What it covers
 
 - Every petal, with stats from the Fandom and wiki.gg wikis
@@ -33,6 +35,7 @@ A free DPS calculator for [florr.io](https://florr.io). Pick a mob and rarity, b
 - **Mob health** follows the game's data cards on wiki.gg: one health curve for every mob, with Ultra at ×196,830 since the October 2025 Ultra buff.
 - **Highest DPS for my level** in the Talents panel spends the TP your level gives on whatever raises DPS most against your target with your build.
 - Petal and mob data were cross-checked against stormlet's calculator (florrdps) as well as Huo_guo_tu31's.
+- **Damage and body types (Dec 2026 update):** every petal hits with its type (Normal, Blunt, Pierce, Soft, Lightning, Poison) and every mob has a body type (Normal, Armored, Tough, Soft), using the multipliers from florr.io/utils/damage. The Target Dummy's body type and damage type can be set like in game.
 - **Also counted:** Dead Leaf health and reload, Golden Leaf, Clover luck on Dice, all four Card suits, all 28 Dominoes, Claw's bonus above 80% health, Laser's beam, Battery's 3 charges, summons.
 
 Checked against [Huo_guo_tu31's calculator](https://github.com/huoguotu/florr-dps) petal by petal. Without tick rounding, FlorrDpsCal gives 599,771 for the Fandom wiki's Light Bur Lentil build (the wiki lists 599,840) and 219,611 for its Laser Yin Yang build (218,700 listed, without the Lights).
@@ -58,4 +61,3 @@ GitHub Pages hosts the file. Like any website host, GitHub keeps its own server 
 Open an issue with the petal, rarity, target and what you expected. A Target Dummy screenshot helps a lot.
 
 Unofficial fan-made tool. Not affiliated with florr.io or M28.
-- **Damage and body types (Dec 2026 update):** every petal hits with its type (Normal, Blunt, Pierce, Soft, Lightning, Poison) and every mob has a body type (Normal, Armored, Tough, Soft), using the multipliers from florr.io/utils/damage. The Target Dummy's body type and damage type can be set like in game.
